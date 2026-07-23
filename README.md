@@ -19,7 +19,7 @@ I am Aryushi Mishra, an aspiring Data and AI professional with a strong interest
 </div>
 
 
-## 🏆 GitHub Trophies
+##🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=aryushimishra&theme=radical&no-frame=false&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
